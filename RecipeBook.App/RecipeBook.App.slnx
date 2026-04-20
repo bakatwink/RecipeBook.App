@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/RecipeBook/">
+    <Project Path="../RecipeBook.Core/RecipeBook.Core.csproj" />
+    <Project Path="RecipeBook.App.csproj" />
+  </Folder>
+</Solution>
